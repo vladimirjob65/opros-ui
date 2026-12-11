@@ -1263,7 +1263,7 @@ class PollerApp:
         self.stats_table.all_rows = rows
         self.stats_table.filter_text(self.stats_filter.get())
         today = datetime.now().date()
-        week_start = datetime.now() - timedelta(days=7)
+        week_start = datetime.now(timezone.utc) - timedelta(days=7)
         count_today = 0
         count_week = 0
         total_seconds = 0.0
